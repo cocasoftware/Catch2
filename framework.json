@@ -1,0 +1,21 @@
+{
+  "name": "catch2",
+  "version": "3.14.0",
+  "type": "custom",
+  "description": "Catch2 — a modern C++ unit test framework.",
+  "publish": {
+    "headers": {
+      "include_dirs": ["src"],
+      "patterns": ["catch2/**/*.hpp", "catch2/**/*.h"]
+    },
+    "binaries": {
+      "glob": ["libCatch2*", "Catch2*"],
+      "include_static": true,
+      "include_pdb": false
+    },
+    "extras": [
+      { "from": "${source}/LICENSE.txt", "to": "." }
+    ],
+    "cmake_config": "auto"
+  }
+}
