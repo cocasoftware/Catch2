@@ -1,5 +1,8 @@
 {
   "name": "catch2",
+  "binaries": [
+    { "name": "Catch2WithMain", "type": "static", "alias": "catch2" }
+  ],
   "version": "3.14.0",
   "type": "custom",
   "description": "Catch2 — a modern C++ unit test framework.",
